@@ -1,0 +1,9 @@
+export const AUTO_CLICKER_THRESHOLD = 100;
+export const DEFENSE_THRESHOLD = 1_000_000;
+export const AUTO_CLICK_INTERVAL_MS = 5; // Further decreased from 10 to make it even faster
+export const BASE_AUTO_CLICK_AMOUNT = 251; // A prime number for more interesting counting
+export const BASE_MAX_COOKIE_HEALTH = 100;
+export const BASE_COOKIE_CLICK_AMOUNT = 1;
+export const BULLET_DAMAGE = 10;
+export const FIRST_WARNING_THRESHOLD = 500_000;
+export const SECOND_WARNING_THRESHOLD = 750_000;
